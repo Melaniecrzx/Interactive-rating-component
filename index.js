@@ -4,14 +4,21 @@ const ratingCard = document.getElementById('rating-card');
 const thanksCard = document.getElementById('thanks-card');
 const submitBtn = document.getElementById('submit-btn');
 
+let selectedValue = null;
+
 const getValue = (btn) => {
     console.log(btn.value);
-    valueSelected.textContent = btn.value;
+    selectedValue = btn.value;
+    valueSelected.textContent = selectedValue;
 }
 
 const hidePage = () => {
-    ratingCard.classList.add('hidden');
-    thanksCard.classList.remove('hidden');
+  if (selectedValue === null) {
+    alert('Please select a rating before submitting.');
+  } else {
+      ratingCard.classList.add('hidden');
+      thanksCard.classList.remove('hidden');
+  }
 }
 
 const changeBtn = () => {
