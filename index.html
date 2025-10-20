@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interacting Rating Component</title>
+    <link rel="stylesheet" href="src/styles.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="images/favicon-32x32.png" rel="icon"> 
+    <script src="index.js" defer></script>
+    </head>
+    <body class="bg-[var(--grey950)] flex flex-col items-center justify-center min-h-screen">
+        <main class="bg-[image:var(--gradient)] flex flex-col items-center justify-center p-7 max-w-[327px] md:p-8 md:max-w-[412px] rounded-3xl" id="rating-card">
+            <section class="flex flex-col gap-6 md:gap-8" id="rating-content">
+                <div class="rounded-3xl h-10 md:h-12 w-10 md:w-12 bg-[var(--grey900)] items-center flex justify-center">
+                    <img src="images/icon-star.svg" alt="icon star" class="">   
+                </div>
+                <div class="flex flex-col gap-4">
+                    <h1 class="text-white [font:var(--font2)] md:[font:var(--font1)]">How did we do?</h1>
+                    <p class="text-[var(--grey500)] [font:var(--font5-regular)] md:[font:var(--font4-regular)]">Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
+                    <ul class="flex gap-4 md:gap-6 [font:var(--font5-bold)] md:[font:var(--font3)] tracking-tighter">
+                        <li class="button bg-[var(--grey900)] text-[var(--grey500)] rounded-3xl w-10 md:w-13 h-10 md:h-13 flex items-center justify-center hover:bg-white hover:text-[var(--grey900)] cursor-pointer transition" value="1">1</li>
+                        <li class="button bg-[var(--grey900)] text-[var(--grey500)] rounded-3xl  w-10 md:w-13 h-10 md:h-13 flex items-center justify-center hover:bg-white hover:text-[var(--grey900)] cursor-pointer transition" value="2">2</li>
+                        <li class="button bg-[var(--grey900)] text-[var(--grey500)] rounded-3xl  w-10 md:w-13 h-10 md:h-13 flex items-center justify-center hover:bg-white cursor-pointer hover:text-[var(--grey900)] transition" value="3">3</li>
+                        <li class="button bg-[var(--grey900)] text-[var(--grey500)] rounded-3xl  w-10 md:w-13 h-10 md:h-13 flex items-center justify-center hover:bg-white cursor-pointer hover:text-[var(--grey900)] transition" value="4">4</li>
+                        <li class="button bg-[var(--grey900)] text-[var(--grey500)] rounded-3xl  w-10 md:w-13 h-10 md:h-13 flex items-center justify-center hover:bg-white cursor-pointer hover:text-[var(--grey900)] transition" value="5">5</li>                        
+                    </ul>
+                </div>
+                <button class="uppercase bg-[var(--orange500)] [font:var(--font5-bold)] md:[font:var(--font5-semibold)] tracking-tighter px-19 py-[6px] text-center rounded-3xl hover:bg-white cursor-pointer transition" id="submit-btn">Submit</button>
+            </section>
+        </main>    
+        <main class="bg-[image:var(--gradient)] flex flex-col items-center justify-center p-7 max-w-[327px] md:p-8 md:max-w-[412px] rounded-3xl gap-6 md:gap-8 hidden" id="thanks-card">
+            <img src="images/illustration-thank-you.svg" alt="illustration-thank-you">
+            <p class="text-[var(--orange500)] font-[var(--font5-regular)] md:font-[var(--font4-regular)] bg-[var(--grey900)] rounded-3xl px-4 py-1">You selected <span id="value-selected"></span> out of 5</p>
+            <div class="flex flex-col gap-4 justify-center items-center">
+                <h1 class="text-white [font:var(--font2)] md:[font:var(--font1)]">Thank you!</h1>
+                <p class="text-[var(--grey500)] [font:var(--font5-regular)] md:[font:var(--font4-regular)] text-center">We appreciate you taking the time to give a rating. If you ever need more support, don’t hesitate to get in touch!</p>
+            </div>
+        </main>    
+    </body>
+</html>

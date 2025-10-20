@@ -1,0 +1,18 @@
+@import "tailwindcss";
+:root {
+    --grey950 : #131518;
+    --grey900: #262E38;
+    --grey500: #969FAD;
+    --orange500: #FC7614;
+    --gradient: linear-gradient(#232A34, #181E27);
+
+    --font1: 600 28px/35px 'Overpass';
+    --font2: 700 24px/30px 'Overpass';
+    --font3: 700 16px/24px 'Overpass';
+    --font4-bold: 700 15px/19px 'Overpass';
+    --font4-regular: 300 15px/19px 'Overpass';
+    --font5-bold: 700 14px/18px 'Overpass';
+    --font5-semibold: 500 14px/24px 'Overpass';
+    --font5-regular: 400 14px/22px 'Overpass';
+
+}
